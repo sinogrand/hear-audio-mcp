@@ -1,0 +1,6 @@
+mcp==1.30.0
+numpy>=1.24
+matplotlib>=3.7
+requests>=2.31
+# Optional for transcribe_lyrics:
+# faster-whisper>=1.0
